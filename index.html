@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header and Navigation -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">MyPortfolio</h2>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <!-- Hero Section -->
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-text">
+                <p class="intro">Hello, I'm a Student</p>
+                <h1>I'm learning <span>Web Development</span></h1>
+                <p>I enjoy building simple, creative and useful websites while learning new technologies.</p>
+                <a href="#projects" class="button">View My Projects</a>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=700&q=80" alt="Student portrait placeholder">
+            </div>
+        </section>
+
+
+        <!-- About Section -->
+        <section class="section about" id="about">
+            <h2>About Me</h2>
+            <p>I am a college student interested in technology, coding and creative problem-solving. I am currently learning HTML, CSS and programming fundamentals. I like trying new ideas and improving my work through practice.</p>
+        </section>
+
+
+        <!-- Skills Section -->
+        <section class="section skills" id="skills">
+            <h2>My Skills</h2>
+            <div class="skill-grid">
+                <div class="skill-card">HTML5</div>
+                <div class="skill-card">CSS3</div>
+                <div class="skill-card">Python</div>
+                <div class="skill-card">C Programming</div>
+                <div class="skill-card">Problem Solving</div>
+                <div class="skill-card">Responsive Design</div>
+            </div>
+        </section>
+
+
+        <!-- Projects Section -->
+        <section class="section projects" id="projects">
+            <h2>My Projects</h2>
+            <div class="project-grid">
+                <article class="project-card">
+                    <h3>Personal Portfolio</h3>
+                    <p>A responsive portfolio website made using HTML and CSS to introduce myself and show my work.</p>
+                </article>
+                <article class="project-card">
+                    <h3>NOVA Store</h3>
+                    <p>A modern clothing store website concept with product cards and a clean layout.</p>
+                </article>
+                <article class="project-card">
+                    <h3>Quiz Game</h3>
+                    <p>A JavaScript quiz program that asks questions, checks answers and keeps score.</p>
+                </article>
+            </div>
+        </section>
+
+
+        <!-- Contact Section -->
+        <section class="section contact" id="contact">
+            <h2>Contact Me</h2>
+            <p>Have an idea or want to connect? Send me a message.</p>
+            <form>
+                <label for="name">Your Name</label>
+                <input type="text" id="name" placeholder="Enter your name" required>
+
+                <label for="email">Your Email</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+
+                <label for="message">Message</label>
+                <textarea id="message" rows="5" placeholder="Write your message" required></textarea>
+
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 MyPortfolio | Made with HTML & CSS</p>
+    </footer>
+</body>
+</html>
